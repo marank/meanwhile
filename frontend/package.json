@@ -27,12 +27,12 @@
   },
   "dependencies": {
     "@fullcalendar/vue3": "7.1.5",
-    "@lucide/vue": "^1.87.0",
+    "@lucide/vue": "^1.90.0",
     "pinia": "^4.1.0",
     "temporal-polyfill": "^1.0.9",
     "vue": "^3.5.47",
-    "vue-i18n": "^11.4.25",
-    "vue-router": "^5.6.1"
+    "vue-i18n": "^11.4.29",
+    "vue-router": "^5.7.1"
   },
   "devDependencies": {
     "@eslint-community/eslint-plugin-eslint-comments": "^4.8.1",
@@ -40,7 +40,7 @@
     "@tailwindcss/vite": "^4.3.5",
     "@tsconfig/node26": "^26.0.2",
     "@types/jsdom": "^30.0.0",
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "@vitejs/plugin-vue": "^6.1.1",
     "@vitest/coverage-v8": "^5.1.2",
     "@vitest/eslint-plugin": "^1.6.28",
@@ -54,19 +54,19 @@
     "eslint-plugin-vuejs-accessibility": "^2.6.3",
     "jiti": "^2.7.0",
     "jscpd": "^5.4.3",
-    "jsdom": "31.0.1",
-    "knip": "^6.51.1",
+    "jsdom": "31.2.0",
+    "knip": "^6.55.0",
     "npm-run-all2": "^9.1.0",
     "openapi-typescript": "^7.13.0",
-    "oxlint": "^1.96.0",
+    "oxlint": "^1.97.0",
     "prettier": "^3.10.2",
     "size-limit": "^14.3.0",
     "tailwindcss": "^4.3.5",
     "typescript": "~6.0.3",
-    "vite": "^8.4.1",
+    "vite": "^8.4.2",
     "vite-plugin-vue-devtools": "^8.2.1",
     "vitest": "^5.1.2",
-    "vue-tsc": "^3.3.14"
+    "vue-tsc": "^3.4.1"
   },
   "engines": {
     "node": "^22.18.0 || >=24.12.0"
