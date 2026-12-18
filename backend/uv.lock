@@ -894,7 +894,7 @@ dev = [
     { name = "pytest-randomly", specifier = ">=5.1.0" },
     { name = "pytest-xdist", specifier = ">=3.8.0" },
     { name = "ruff", specifier = ">=0.17.6" },
-    { name = "types-channels", specifier = ">=4.3.0.20260518" },
+    { name = "types-channels", specifier = ">=4.3.0.20261204" },
     { name = "types-defusedxml", specifier = ">=0.7.0.20260504" },
     { name = "types-polib", specifier = ">=1.2.0.20261115" },
     { name = "types-python-dateutil", specifier = ">=2.9.0.20261116" },
@@ -1504,15 +1504,15 @@ wheels = [
 
 [[package]]
 name = "types-channels"
-version = "4.3.0.20260518"
+version = "4.3.0.20261204"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "asgiref" },
     { name = "django-stubs" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/16/35/e1048eb8dc607873682a60bb034870b5135b34ee7c788c77012b04e179fa/types_channels-4.3.0.20260518.tar.gz", hash = "sha256:c1045a7f6e36b127e0c1c776a1727734cbbd1e36c4340414985ad4c3dde48d20", size = 15549, upload-time = "2026-05-18T06:06:16.092Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/41/2d/bc1196d096746b9e30b644e527b20150a5e38e241848abb55dad41440c7a/types_channels-4.3.0.20261204.tar.gz", hash = "sha256:65e6b3ad535ac4808aab749aa637aeb2ad16b482a31342a992e1bb0155ac6f89", size = 15896, upload-time = "2026-12-04T02:38:41.571Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/fc/e3/939312e5a5f184fe54f17e323a81426d19eddde0ed25ed745fcba5c8e515/types_channels-4.3.0.20260518-py3-none-any.whl", hash = "sha256:98443bd8a5892d87b535b3b54a409441d401a60df3c426f82a79faae12bdd8e7", size = 21120, upload-time = "2026-05-18T06:06:15.045Z" },
+    { url = "https://files.pythonhosted.org/packages/89/1c/5739cdfd14d9d4a1f072252d9c7ea4c647e30a461e56a08e783baa7d72e0/types_channels-4.3.0.20261204-py3-none-any.whl", hash = "sha256:fc829c5fca45425ff9c2a41102fd961ead984a8ef661c87f99e1596539938b6b", size = 21209, upload-time = "2026-12-04T02:38:40.774Z" },
 ]
 
 [[package]]
