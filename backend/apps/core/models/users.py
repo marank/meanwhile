@@ -67,7 +67,7 @@ class User(UUIDModel, TimestampedModel, AbstractUser):
     email_notifications = models.JSONField(default=dict, blank=True)
 
     # Replaces the auth Group relation of PermissionsMixin, which the stubs cannot express.
-    groups: models.ManyToManyField[UserGroup, Any] = models.ManyToManyField(  # type: ignore[assignment]
+    groups: models.ManyToManyField[UserGroup, Any] = models.ManyToManyField(  # type: ignore[assignment, unused-ignore]
         "UserGroup",
         related_name="user_set",
         db_table="user_group_members",
@@ -77,8 +77,8 @@ class User(UUIDModel, TimestampedModel, AbstractUser):
     USERNAME_FIELD = "email"
     REQUIRED_FIELDS = []
 
-    # The stubs expect django.contrib.auth's UserManager, whose username-based create_user this replaces.
-    objects: ClassVar[UserManager] = UserManager()  # type: ignore[assignment]
+    # Replaces django.contrib.auth's UserManager and its username-based create_user.
+    objects: ClassVar[UserManager] = UserManager()
 
     class Meta:
         db_table = "users"
