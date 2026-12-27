@@ -3,7 +3,7 @@ Custom django-allauth account adapter.
 """
 
 import logging
-from typing import Any
+from typing import Any, cast
 
 from allauth.account.adapter import DefaultAccountAdapter
 from django import forms
@@ -33,7 +33,7 @@ class AccountAdapter(DefaultAccountAdapter):  # type: ignore[misc]  # allauth sh
 
     def save_user(self, request: HttpRequest, user: User, form: forms.Form, commit: bool = True) -> User:
         # Let allauth + our SignupForm set email, password, display_name.
-        user = super().save_user(request, user, form, commit=False)
+        user = cast(User, super().save_user(request, user, form, commit=False))
 
         # Ensure display_name from the extra signup form is present.
         if hasattr(form, "cleaned_data"):

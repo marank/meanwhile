@@ -63,7 +63,7 @@ def notification_link(user: User, type: str, event: Event | None, calendar_id: A
     if can_open_event(event, user):
         return f"/event/{event.id}"
     participant = (
-        EventParticipant.objects.filter(event_id__in=[event.id, event.parent_id])
+        EventParticipant.objects.filter(event_id__in=[i for i in (event.id, event.parent_id) if i])
         .filter(Q(user=user) | Q(email__iexact=user.email))
         .first()
     )
