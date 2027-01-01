@@ -30,7 +30,7 @@ FROM ghcr.io/astral-sh/uv:0.14@sha256:63f073253f2826c7776cfd6072c08003422c4ada0e
 # --- App --------------------------------------------------------------------------------------
 # Named "runtime": CI builds it without cache (no-cache-filters), so system package updates are
 # never held back.
-FROM python:3.15-slim-trixie@sha256:b70a7fb3e60ceaf202ec9643be7d05cfddd334840ec58c54cda64242d743e41d AS runtime
+FROM python:3.15-slim-trixie@sha256:0f67aa500f18586fe4e9bb124c4431661e28e5254fddab76027fc8b8fc751b8a AS runtime
 ARG PG_MAJOR
 ARG SUPERVISOR_VERSION
 
